@@ -83,3 +83,10 @@ h2.a-c-p2 { line-height: 1.2; }
   .logo { width: 56px; height: 56px; }
   .instagram-section { overflow: hidden; }
 }
+/* footer: three columns same line lo */
+.footer-col h3,
+.footer-logo { height: 40px; margin: 0 0 25px; }
+.footer-col h3 { line-height: 40px; }
+.footer-logo { display: flex; align-items: center; justify-content: center; gap: 12px; }
+.footer-logo i { font-size: 28px; }
+.footer-logo h2 { margin: 0; font-size: 34px; line-height: 40px; white-space: nowrap; }
