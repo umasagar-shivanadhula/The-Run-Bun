@@ -1,0 +1,85 @@
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 110px; }
+
+/* header */
+.site-header { background: #4B2E2B; color: #FFF8F0; }
+.logo { width: 72px; height: 72px; object-fit: cover; border-radius: 50%; }
+.header-actions { display: flex; align-items: center; gap: 8px; }
+.icon-btn { background: none; border: 0; color: #FFF8F0; font-size: 20px; padding: 6px 8px; position: relative; }
+.icon-btn:hover { color: #C08552; }
+.count { position: absolute; top: -4px; right: -4px; background: #e48532; color: white; border-radius: 10px; font-size: 11px; padding: 0 6px; }
+.cart-total { margin-left: 10px; font-size: 16px; }
+.search-bar { padding: 0 16px 12px; max-width: 600px; margin: auto; }
+
+.hero_container { display: flex; align-items: center; justify-content: center; padding: 16px; }
+.hero_subc1 { margin: 0; color: #212529; }
+
+h2.a-c-p2 { line-height: 1.2; }
+.product-card img { object-fit: cover; }
+.cart-btn { background: none; border: 0; border-bottom: 3px solid #C08552; white-space: nowrap; }
+.cart-btn:focus-visible { opacity: 1; }
+.action-area:focus-within .price { opacity: 0; }
+.like-btn { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border: 0; border-radius: 50%; background: white; color: #e48532; }
+
+.registration { width: auto; margin: 80px 30px 30px; }
+.registration-form h2 { font-size: 50px; font-weight: bold; font-style: italic; }
+.registration-form .field { width: 70%; }
+.registration-form .field > * { width: 100%; }
+.registration-form .alert { width: 70%; }
+
+.team-label { color: #e48532; font-size: 25px; font-weight: normal; }
+.team-title { font-size: 50px; font-weight: bold; font-style: italic; }
+.chef-card img { object-fit: cover; }
+.chef-card:focus-within .chef-info { opacity: 1; transform: translateY(0); }
+.chef-info .social-icons a { background: #4B2E2B; width: 36px; height: 36px; }
+
+/* scroll animation */
+.reveal { opacity: 0; translate: 0 40px; transition: opacity .7s ease, translate .7s ease; }
+.reveal.visible { opacity: 1; translate: 0 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; translate: none; transition: none; }
+}
+
+/* touch screens lo hover undadu */
+@media (hover: none) {
+  .product-card .action-area { height: 70px; }
+  .product-card .price, .product-card:hover .price { opacity: 1; }
+  .product-card .cart-btn { opacity: 1; top: 34px; transform: translateX(-50%); }
+  .chef-info { opacity: 1; transform: none; padding: 12px 0; }
+}
+
+/* tablet */
+@media (max-width: 1024px) {
+  .about-container { flex-direction: column; }
+  .about_subc1 { width: auto; margin: 0 16px 20px; }
+  .our-chefs { grid-template-columns: repeat(2, 1fr); justify-items: center; }
+  .registration { flex-direction: column; margin: 40px 16px; }
+  .registration-form { width: auto; margin: 30px 16px; padding: 0; }
+  .registration-video { width: 100%; margin: 0; }
+  .registration-video iframe { height: 450px; }
+  .instagram-section { flex-direction: column; }
+  .instagram-gallery { width: 100%; max-width: 100%; }
+  .footer-container { flex-direction: column; text-align: center; }
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  .a-c-p2 { font-size: 38px; }
+  .our-chefs { grid-template-columns: 1fr; margin: 10px 16px; }
+  .our-team { flex-direction: column; align-items: center; text-align: center; margin: 30px 16px; gap: 12px; }
+  .registration-form .field, .registration-form button, .registration-form .alert { width: 100%; }
+  .registration-video iframe { height: 300px; }
+  .instagram-gallery { gap: 20px; }
+  .instagram-gallery img { height: 110px; }
+}
+
+/* small mobile */
+@media (max-width: 480px) {
+  .content { font-size: 28px; }
+  .a-c-p2 { font-size: 30px; }
+  .registration-form h2 { font-size: 36px; }
+  .logo { width: 56px; height: 56px; }
+  .instagram-section { overflow: hidden; }
+}
