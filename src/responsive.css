@@ -90,3 +90,15 @@ h2.a-c-p2 { line-height: 1.2; }
 .footer-logo { display: flex; align-items: center; justify-content: center; gap: 12px; }
 .footer-logo i { font-size: 28px; }
 .footer-logo h2 { margin: 0; font-size: 34px; line-height: 40px; white-space: nowrap; }
+/* footer: rendu vaipula equal gap */
+@media (min-width: 1200px) {
+  .footer-container {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 440px) 300px;
+    justify-content: space-between;
+    gap: 40px;
+  }
+}
+
+.subscribe-form input { min-width: 0; }
+.subscribe-form button { flex: 0 0 60px; padding: 0; }
