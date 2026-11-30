@@ -6,7 +6,7 @@ const emptyForm = { name: '', phone: '', course: '', requirements: '' }
 function validate({ name, phone, course }) {
   const errors = {}
   if (name.trim().length < 2) errors.name = 'Enter Your Name.'
-  if (!/^[6-9]\d{9}$/.test(phone)) errors.phone = 'Correct 10-digit mobile number ivvandi.'
+if (!/^[6-9]\d{9}$/.test(phone)) errors.phone = 'Enter a valid 10-digit mobile number.'
   if (!course) errors.course = ' Select Type of Class.'
   return errors
 }
@@ -29,7 +29,7 @@ export default function Registration() {
     setErrors(found)
     if (Object.keys(found).length === 0) {
       // Demo: backend ledu, kabatti data ekkadiki vellaledu
-      setSuccess(`Thanks ${form.name.trim()}! Demo registration complete ayyindi.`)
+      setSuccess(`Thanks ${form.name.trim()}! Demo registration completed.`)
       setForm(emptyForm)
     }
   }
@@ -44,7 +44,7 @@ export default function Registration() {
         <FormField {...common('name')} label="Name" />
         <FormField {...common('phone')} label="Phone" type="tel" maxLength={10} />
         <FormField {...common('course')} label="Class" as="select">
-          <option value="">Class select cheyandi</option>
+          <option value="">Select a class</option>
           <option>Cake Baking</option>
           <option>Cupcake Decoration</option>
           <option>Bread Making</option>

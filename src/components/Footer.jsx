@@ -31,7 +31,7 @@ export default function Footer() {
                 value={email} onChange={(e) => { setEmail(e.target.value); setDone(false) }} />
               <button type="submit" aria-label="Subscribe"><i className="fa-solid fa-paper-plane" /></button>
             </form>
-            {done && <p role="status">Demo subscription complete ayyindi.</p>}
+            {done && <p role="status">Demo subscription completed.</p>}
           </div>
         </div>
         <div className="footer-bottom">Copyright © 2026 All rights reserved | Made with ❤️ by The Bun Run</div>

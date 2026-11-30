@@ -19,7 +19,7 @@ export default function CartDrawer({ open, items, total, onChange, onClose }) {
         </div>
         <div className="offcanvas-body">
           {items.length === 0 ? (
-            <p>Cart khali ga undi.</p>
+            <p>Your cart is empty.</p>
           ) : (
             <>
               <ul className="list-group list-group-flush">

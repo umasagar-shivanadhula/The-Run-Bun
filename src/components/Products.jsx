@@ -16,7 +16,7 @@ export default function Products({ search, wishlist, wishlistOnly, onToggleWishl
     <section className="product container-fluid px-lg-4 py-4" id="products">
       {visibleGroups.length === 0 && (
         <p className="text-center py-5" role="status">
-          {wishlistOnly && wishlist.length === 0 ? 'Wishlist khali ga undi.' : 'Em dorakaledu.'}
+          {wishlistOnly && wishlist.length === 0 ? 'Your wishlist is empty.' : 'No products found.'}
         </p>
       )}
       {visibleGroups.map((group) => (
